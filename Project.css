@@ -1,0 +1,102 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'poppin' sans-serif;
+}
+
+body{
+    height: 100vh;
+    background-color: rgb(199, 202, 203);
+}
+.main_box {
+    display: flex;
+    margin: 2%;
+    padding: 0 2%;
+    justify-content: flex-end;
+    background-color: antiquewhite;
+    text-decoration: none;
+    justify-content: space-between;
+    align-items: center;
+
+
+}
+.navbar {
+    display: flex;
+    justify-content: space-evenly;
+    width: 100%;
+    color: white;
+}
+.home {
+    border: 1px solid white;
+    box-shadow: 1px 1px 5px wheat ;
+    background-color: rgb(218, 209, 197);
+    text-align: center;
+    padding: 2%;
+    margin: 2%;
+    color: white;
+     box-shadow: -4px -6px 8px white,
+                4px 6px 9px aquamarine;
+    
+    
+}
+.about {
+     border: 1px solid white;
+    box-shadow: 1px 1px 5px wheat ;
+    background-color: rgb(218, 209, 197);
+    text-align: center;
+    padding: 2%;
+    margin: 2%;
+     box-shadow: -4px -6px 8px white,
+                4px 6px 9px aquamarine;
+    
+    
+
+}
+.service {
+     border: 1px solid white;
+    box-shadow: 1px 1px 5px wheat ;
+    background-color: rgb(218, 209, 197);
+    text-align: center;
+    padding: 2%;
+    margin: 2%;
+     box-shadow: -4px -6px 8px white,
+                4px 6px 9px aquamarine;
+    
+    
+}
+.contact {
+     border: 1px solid white;
+    box-shadow: 1px 1px 5px wheat ;
+    background-color: rgb(218, 209, 197);
+    text-align: center;
+    padding: 2%;
+    margin: 2%;
+     box-shadow: -4px -6px 8px white,
+                4px 6px 9px aquamarine;
+    
+    
+}
+.feedback {
+     border: 1px solid white;
+    box-shadow: 1px 1px 5px wheat ;
+    background-color: rgb(218, 209, 197);
+    text-align: center;
+    padding: 2%;
+    margin: 2%;
+    box-shadow: -4px -6px 8px white,
+                4px 6px 9px aquamarine;
+    
+}
+span a {
+    text-decoration: none;
+    color: rgb(103, 85, 63);
+    font-size: 18px;
+}
+.name a{
+    font-size: 27px;
+    font-weight: 600;
+    padding: 2% 0;
+    text-decoration: none;
+    color: rgb(90, 85, 79);
+
+}

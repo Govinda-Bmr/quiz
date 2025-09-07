@@ -1,0 +1,50 @@
+*{
+    font-size: 20px;
+    margin: 0px;
+    padding: 0px;
+}
+#practice{
+    background-color: black;
+
+}
+a{
+    text-decoration: none;
+}
+
+#id{
+    margin-right: 200px;
+}
+#idd{
+    color: #e47979;
+    margin-right: 200px;
+}
+
+h1{
+    text-align: center;
+    color: rgb(173, 239, 41);
+    background-color: #e47979;
+    height: 40px;
+    width: 150px;
+    border-radius: 6%;
+    margin-left: 700px;
+    padding-top: 15px; 
+    border-radius: 5px;
+    border-style: dashed;
+    border-color: black;
+    margin-top: 20px;
+   
+}
+h1:hover{
+    background-color: brown;
+    border-radius: 10%;
+    border-color: white;
+}
+button:active{
+    background-color: aquamarine;
+    border-radius: 20%;
+}
+
+a:active {
+    text-decoration: yellow solid line-through;
+
+}

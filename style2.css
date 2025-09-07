@@ -1,0 +1,72 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-image: url("photo.jpg");
+    background-size: cover;
+    color: white;
+}
+
+.container {
+    height: 570px;
+    width: 400px;
+    border: 1.5px solid black;
+    background-image: url("photo2.jpg");
+
+}
+
+#pappu {
+    margin: 5px 2px 5px 15px;
+    padding: 5px;
+    display: flex;
+    font-weight: 400;
+}
+
+#pappu:hover {
+    border: 1.5px solid aqua;
+    border-radius: 10px;
+    box-shadow: 2px 2px 8px aqua;
+    transition: box-shadow 1s ease-in-out 0.2s;
+    font-weight: 900;
+}
+h1 {
+    font-weight: 400;
+    text-align: center;
+    position: relative;
+    left: 40px;
+}
+
+.heading {
+    display: flex;
+    text-align: center;
+    margin: 8px 8px 15px 8px;
+}
+/* .Gallery:hover {
+    border: 1.5px solid black;
+} */
+
+.heading i {
+    position: relative;
+    top: 13px;
+    left: 84px;
+}
+
+.heading:hover {
+    border: 1.2px solid lightblue;
+}
+
+p {
+    position: relative;
+    left: 10px;
+}
+.container .media i {
+    position: relative;
+    top: 250px;
+    left: 40%;
+}
+
+.media i:hover {
+    box-shadow: 2px 2px 5px brown;
+}
+

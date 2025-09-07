@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Interactive Quiz Application</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="quiz.css" />
+</head>
+<body>
+  <main class="quiz-container" role="main" aria-label="Interactive Quiz Application">
+    <div class="question-number" id="question-number" aria-live="polite"></div>
+    <div class="question-text" id="question-text"></div>
+    <div id="options-container" role="list"></div>
+    <button id="next-btn" class="btn-next" disabled aria-label="Next question">Next</button>
+    <div class="score-area" id="score-area" aria-live="polite"></div>
+  </main>
+  <footer>
+    Interactive Quiz Application &mdash; Front End Task 1
+  </footer>
+
+  <script src="quiz.js"></script>
+</body>
+</html>
