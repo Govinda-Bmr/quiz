@@ -98,11 +98,38 @@
 //     rnum = ((Math.random()*10)+start) + ((Math.random()*10)+
 // }
 //Qs4.Whatistheoutputofthefollowingcode:letlength=4;functioncallback(){console.log(this.length);
-const object={
-    message:'Hello,World!',
-   lwda : () =>{
-        console.log(this.message);
-    }
-};
-object.lwda();
+// const object={
+//     message:'Hello,World!',
+//    lwda : () =>{
+//         console.log(this.message);
+//     }
+// };
+// object.lwda();
+// let arr = [{
+//     name: "Govinda",
+//     branch: "Cse",
+// },
+// { 
+//     name: "mohit jhutnami",
+//     branch: "pro csee"
 
+// },
+// {
+//     name:"Sohan Lwaddd",
+//     branch: "iit bombay Cse",
+// },
+// ];
+
+// arr.forEach(function(element) {
+//     console.log(element.name);
+// });
+// let display = function(el){
+//     console.log(el.branch);
+// }
+// // arr.forEach(display);
+// for(let i = 0 ; i < arr.length ; i++){
+//     console.log(arr[i].branch);
+// }
+let array = ["govind", "sohani", "jhutnami"];
+let newArray = [...array.map(word => word.toUpperCase())];
+console.log(newArray);

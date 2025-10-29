@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LightCode Menu</title>
+  <link rel="stylesheet" href="syle.css" />
+</head>
+<body>
+
+  <nav>
+    <div class="logo">Light<span>Code.</span></div>
+
+    <div class="menu-btn" id="menu-btn">☰</div>
+
+    <ul class="menu" id="menu">
+      <li><a href="#">Home</a></li>
+      <li><a href="#">About</a></li>
+
+      <li class="dropdown-parent">
+        <a href="#" id="pagesBtn">Pages ▾</a>
+        <ul class="dropdown" id="pagesDropdown">
+          <li><a href="#">Pricing</a></li>
+          <li><a href="#">Portfolio</a></li>
+          <li class="sub-dropdown-parent">
+            <a href="#" id="teamBtn">Team ▸</a>
+            <ul class="sub-dropdown" id="teamDropdown">
+              <li><a href="#">Team-1</a></li>
+              <li><a href="#">Team-2</a></li>
+              <li><a href="#">Team-3</a></li>
+              <li><a href="#">Team-4</a></li>
+            </ul>
+          </li>
+          <li><a href="#">FAQ</a></li>
+        </ul>
+      </li>
+
+      <li><a href="#">Blog</a></li>
+      <li><a href="#">Contact us</a></li>
+    </ul>
+  </nav>
+
+  <script src="script.js"></script>
+</body>
+</html>

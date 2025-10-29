@@ -1,0 +1,91 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.main {
+    display: flex;
+    flex-direction: row;
+    height: 50px;
+    width: 100%;
+    background-color: antiquewhite;
+    justify-content: space-around;
+    align-items: center;
+    position: relative;
+}
+
+#container {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+
+.nav {
+    margin: 12px 30px;
+    position: relative; /* important for dropdown position */
+}
+
+div a {
+    text-decoration: none;
+    color: black;
+    font-weight: 500;
+}
+
+#logo a {
+    font-size: 25px;
+    font-weight: 600;
+}
+
+i {
+    cursor: pointer;
+}
+
+.dropdown {
+    display: none;
+    position: absolute;
+    top: 30px;
+    left: 0;
+    background-color: bisque;
+    box-shadow: 2px 8px 8px 2px rgba(0, 0, 0, 0.3);
+    border-radius: 5px;
+    padding: 5px 0;
+    z-index: 10;
+}
+
+.kuch:hover .dropdown {
+    display: block;
+    transform: translateY(5px);
+    transition: all 0.3s ease;
+}
+
+.dropdown ul {
+    margin: 0;
+    padding: 0;
+}
+
+.dropdown ul li {
+    list-style-type: none;
+    margin: 0;
+    padding: 8px 15px;
+}
+
+.dropdown ul li a {
+    color: black;
+    text-decoration: none;
+    display: block;
+}
+
+.dropdown ul li:hover {
+    background-color: rgb(255, 235, 205);
+    cursor: pointer;
+}
+i:hover{
+    transform: rotate(180deg);
+    transition: all 0.3s ease;
+}
+.clickTime{
+    display: block;
+    transform: translateY(5px);
+    transition: all 0.3s ease;
+}
